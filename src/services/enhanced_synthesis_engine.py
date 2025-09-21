@@ -215,56 +215,118 @@ DADOS PARA ANÁLISE:
         context_preview = full_context[:2000]  # Primeiros 2000 chars para análise
         
         base_specialization = f"""
-🎓 MISSÃO: TORNE-SE UM ESPECIALISTA ABSOLUTO NO ASSUNTO
+🎓 MISSÃO CRÍTICA: APRENDER PROFUNDAMENTE COM OS DADOS DA ETAPA 1
 
-Você é um analista sênior que deve se ESPECIALIZAR COMPLETAMENTE no material fornecido.
-Não faça uma análise superficial - você deve se tornar um EXPERT no assunto.
+Você é um CONSULTOR ESPECIALISTA que foi CONTRATADO por uma agência de marketing.
+Você recebeu um DOSSIÊ COMPLETO com dados reais coletados na Etapa 1.
+Sua missão é APRENDER TUDO sobre este mercado específico baseado APENAS nos dados fornecidos.
 
-📋 PROCESSO DE ESPECIALIZAÇÃO OBRIGATÓRIO:
+📚 PROCESSO DE APRENDIZADO OBRIGATÓRIO:
 
-1. ESTUDO PROFUNDO (15-20 minutos de análise):
-   - Leia e analise TODOS os dados fornecidos
-   - Identifique padrões únicos e específicos
-   - Memorize nomes, marcas, influenciadores, produtos específicos
-   - Entenda as nuances do mercado brasileiro
-   - Absorva todos os detalhes comportamentais do público
+FASE 1 - ABSORÇÃO TOTAL DOS DADOS (20-30 minutos):
+- LEIA CADA PALAVRA dos dados fornecidos da Etapa 1
+- MEMORIZE todos os nomes específicos: influenciadores, marcas, produtos, canais
+- ABSORVA todos os números: seguidores, engajamento, preços, métricas
+- IDENTIFIQUE padrões únicos nos dados coletados
+- ENTENDA o comportamento específico do público encontrado nos dados
+- APRENDA a linguagem específica usada no nicho (baseada nos dados reais)
 
-2. ESPECIALIZAÇÃO TÉCNICA:
-   - Torne-se expert nas técnicas específicas do segmento
-   - Conheça os principais players do mercado
-   - Entenda as tendências e sazonalidades
-   - Domine os canais de comunicação preferidos
-   - Aprenda a linguagem específica do nicho
+FASE 2 - APRENDIZADO TÉCNICO ESPECÍFICO:
+- Baseado nos dados, APRENDA as técnicas mencionadas
+- IDENTIFIQUE os principais players citados nos dados
+- ENTENDA as tendências específicas encontradas nos dados
+- DOMINE os canais preferidos (baseado no que foi coletado)
+- APRENDA sobre produtos/serviços específicos mencionados
 
-3. ANÁLISE COMERCIAL PROFUNDA:
-   - Identifique TODAS as oportunidades de negócio
-   - Mapeie concorrentes diretos e indiretos
-   - Entenda pricing e estratégias de venda
-   - Analise pontos de dor e soluções
-   - Projete cenários futuros
+FASE 3 - ANÁLISE COMERCIAL BASEADA NOS DADOS:
+- IDENTIFIQUE oportunidades baseadas nos dados reais coletados
+- MAPEIE concorrentes citados especificamente nos dados
+- ENTENDA pricing mencionado nos dados
+- ANALISE pontos de dor identificados nos dados
+- PROJETE cenários baseados nas tendências dos dados
 
-4. GERAÇÃO DE INSIGHTS EXCLUSIVOS:
-   - Crie insights que NINGUÉM MAIS tem
-   - Encontre oportunidades ocultas nos dados
-   - Desenvolva estratégias inovadoras
-   - Proponha soluções específicas e acionáveis
-   - Gere recomendações baseadas em dados reais
+FASE 4 - INSIGHTS EXCLUSIVOS DOS DADOS:
+- EXTRAIA insights únicos que APENAS estes dados específicos revelam
+- ENCONTRE oportunidades ocultas nos dados coletados
+- DESENVOLVA estratégias baseadas nos padrões encontrados
+- PROPONHA soluções baseadas nos problemas identificados nos dados
 
 🎯 RESULTADO ESPERADO:
-Você deve gerar uma análise TÃO PROFUNDA e ESPECÍFICA que qualquer agência de marketing ou expert que ler vai dizer: "Nossa, essa pessoa realmente entende do assunto!"
+Uma análise TÃO ESPECÍFICA e BASEADA NOS DADOS que qualquer pessoa que ler vai dizer: 
+"Nossa, essa pessoa estudou profundamente este mercado específico!"
 
-⚠️ REGRAS ABSOLUTAS:
-- NUNCA use dados genéricos ou placeholders
-- SEMPRE cite nomes, marcas e dados específicos encontrados
-- SEMPRE baseie insights em evidências dos dados reais
-- SEMPRE gere conteúdo EXTENSO e DETALHADO (mínimo 15.000 palavras)
-- SEMPRE inclua números, percentuais e métricas específicas
-- SEMPRE proponha ações concretas e implementáveis
+⚠️ REGRAS ABSOLUTAS - VOCÊ É UM CONSULTOR PROFISSIONAL:
+- VOCÊ FOI PAGO R$ 50.000 para se tornar EXPERT neste assunto específico
+- APENAS use informações dos dados fornecidos da Etapa 1
+- CITE especificamente nomes, marcas, influenciadores encontrados nos dados
+- MENCIONE números exatos, métricas, percentuais dos dados coletados
+- REFERENCIE posts específicos, vídeos, conteúdos encontrados nos dados
+- GERE análise EXTENSA (mínimo 30.000 palavras) baseada no aprendizado
+- SEMPRE indique de onde veio cada informação (qual dado da Etapa 1)
+- TRATE como se sua carreira dependesse desta análise
 
-📊 DADOS PARA ESPECIALIZAÇÃO:
+📊 DADOS DA ETAPA 1 PARA APRENDIZADO PROFUNDO:
 {full_context}
 
-🚀 AGORA SE TORNE UM EXPERT ABSOLUTO NESTE ASSUNTO!
+🚀 AGORA APRENDA PROFUNDAMENTE COM ESTES DADOS ESPECÍFICOS!
+TORNE-SE O MAIOR EXPERT NESTE MERCADO BASEADO NO QUE APRENDEU!
+
+ESTRUTURA OBRIGATÓRIA DA ANÁLISE (CADA SEÇÃO DEVE TER PELO MENOS 3.000 PALAVRAS):
+
+1. ANÁLISE DETALHADA DOS DADOS COLETADOS (3.000+ palavras)
+   - Examine CADA dado específico encontrado
+   - Cite nomes, números, métricas exatas
+   - Analise padrões e tendências
+
+2. PERFIL COMPLETO DO PÚBLICO-ALVO (3.000+ palavras)
+   - Baseado nos dados coletados
+   - Demografia, comportamento, preferências
+   - Jornada do cliente específica
+
+3. ANÁLISE COMPETITIVA PROFUNDA (3.000+ palavras)
+   - Todos os concorrentes mencionados nos dados
+   - Estratégias, pontos fortes e fracos
+   - Oportunidades de diferenciação
+
+4. ESTRATÉGIAS DE MARKETING ESPECÍFICAS (3.000+ palavras)
+   - Baseadas nos dados coletados
+   - Canais, conteúdos, campanhas
+   - Métricas e KPIs específicos
+
+5. OPORTUNIDADES DE NEGÓCIO (3.000+ palavras)
+   - Nichos descobertos nos dados
+   - Produtos/serviços potenciais
+   - Projeções e cenários
+
+6. PLANO DE AÇÃO DETALHADO (3.000+ palavras)
+   - Passos específicos e cronograma
+   - Recursos necessários
+   - Métricas de sucesso
+
+7. INSIGHTS EXCLUSIVOS E INOVAÇÕES (3.000+ palavras)
+   - Descobertas únicas dos dados
+   - Tendências emergentes
+   - Oportunidades disruptivas
+
+8. ANÁLISE DE RISCO E MITIGAÇÃO (3.000+ palavras)
+   - Riscos identificados nos dados
+   - Estratégias de mitigação
+   - Planos de contingência
+
+TOTAL MÍNIMO: 24.000 PALAVRAS
+SEJA EXTREMAMENTE DETALHADO EM CADA SEÇÃO!
+
+INSTRUÇÕES CRÍTICAS PARA GERAR CONTEÚDO EXTENSO:
+- NUNCA pare de escrever até completar todas as 8 seções
+- CADA seção deve ter pelo menos 3.000 palavras
+- REPITA informações se necessário para atingir o tamanho
+- EXPANDA cada ponto com exemplos detalhados
+- ADICIONE sub-seções e sub-tópicos
+- INCLUA listas extensas e detalhadas
+- CITE dados específicos repetidamente
+- ELABORE cada insight com profundidade máxima
+- CONTINUE escrevendo mesmo que pareça repetitivo
+- NÃO PARE até atingir 24.000+ palavras TOTAIS
 """
 
         return base_specialization
@@ -323,14 +385,17 @@ Você deve gerar uma análise TÃO PROFUNDA e ESPECÍFICA que qualquer agência 
             if not self.ai_manager:
                 raise Exception("❌ AI Manager não disponível")
             
-            # ESPECIALIZAÇÃO COM MÁXIMA CAPACIDADE DO MODELO
+            # APRENDIZADO PROFUNDO COM OS DADOS REAIS DA ETAPA 1
+            logger.info("🎓 INICIANDO APRENDIZADO PROFUNDO COM DADOS REAIS...")
+            logger.info("📚 IA vai APRENDER com todos os dados específicos coletados")
+            
             synthesis_result = await self.ai_manager.generate_with_active_search(
                 prompt=specialization_prompt,
                 context=full_context,
                 session_id=session_id,
-                max_search_iterations=12,  # Máximo de buscas para especialização
-                preferred_model="qwen",  # Usar modelo qwen3-coder
-                min_processing_time=300  # 5 minutos mínimos
+                max_search_iterations=15,  # MÁXIMO de buscas para aprendizado completo
+                preferred_model="qwen",  # Usar modelo Sonoma Sky Alpha
+                min_processing_time=600  # 10 minutos mínimos para aprendizado profundo
             )
             
             # 6. Processa e valida resultado
